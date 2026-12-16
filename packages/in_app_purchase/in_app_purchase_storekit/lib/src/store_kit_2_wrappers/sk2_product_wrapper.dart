@@ -270,7 +270,7 @@ enum SK2ProductPurchaseResult {
   /// The purchase succeeded and results in a transaction signed by the App Store.
   success,
 
-  /// The purchase succeeded but the transation could not be verified.
+  /// The purchase succeeded but the transaction could not be verified.
   unverified,
 
   /// The user canceled the purchase.

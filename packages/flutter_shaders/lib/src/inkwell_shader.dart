@@ -32,7 +32,7 @@ typedef ShaderConfigCallback =
 ///
 /// On each frame of the inkwell animation, the provided [callback] will be
 /// invoked with a fragment shader instance, as well as the configuration for
-/// the particular inkwell splash that is occuring. It is the responsibility
+/// the particular inkwell splash that is occurring. It is the responsibility
 /// of the developer to supply both a fragment program and a callback that
 /// delivers the ink well effect.
 ///

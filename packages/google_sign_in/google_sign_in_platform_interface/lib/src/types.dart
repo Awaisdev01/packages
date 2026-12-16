@@ -109,7 +109,7 @@ class InitParameters {
   /// The default is null, meaning no restriction.
   ///
   /// How this restriction is interpreted if provided may vary by platform.
-  // This is in init paramater because different platforms apply it at different
+  // This is in init parameter because different platforms apply it at different
   // stages, and there is no expected use case for an instance varying in
   // hosting restriction across calls, so this allows each implemented to handle
   // it however best applies to its underlying SDK.
@@ -135,7 +135,7 @@ class AuthenticateParameters {
   /// A list of scopes that the application will attempt to use/request
   /// immediately.
   ///
-  /// Implementations should ignore this paramater unless the underlying SDK
+  /// Implementations should ignore this parameter unless the underlying SDK
   /// provides a combined authentication+authorization UI flow. Clients are
   /// responsible for triggering an explicit authorization flow if authorization
   /// isn't granted.
@@ -188,7 +188,7 @@ class AuthorizationRequestDetails {
 /// Parameters for the clientAuthorizationTokensForScopes method.
 //
 // This is distinct from [AuthorizationRequestDetails] to allow for divergence
-// in method paramaters in the future without breaking changes.
+// in method parameters in the future without breaking changes.
 @immutable
 class ClientAuthorizationTokensForScopesParameters {
   /// Creates a new parameter object with the given details.
@@ -201,7 +201,7 @@ class ClientAuthorizationTokensForScopesParameters {
 /// Parameters for the serverAuthorizationTokensForScopes method.
 //
 // This is distinct from [AuthorizationRequestDetails] to allow for divergence
-// in method paramaters in the future without breaking changes.
+// in method parameters in the future without breaking changes.
 @immutable
 class ServerAuthorizationTokensForScopesParameters {
   /// Creates a new parameter object with the given details.

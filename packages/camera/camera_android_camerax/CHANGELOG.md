@@ -1,3 +1,7 @@
+## 0.7.6+5
+
+* Fixed typos in documentation comments.
+
 ## 0.7.6+4
 
 * Fixes camera preview rotating 90 degrees when recording video while streaming

@@ -1853,7 +1853,7 @@ class AndroidCameraCameraX extends CameraPlatform {
   /// successful.
   ///
   /// This method will modify and start the current action's [MeteringPoint]s
-  /// overriden with the [meteringPoint] provided for the specified
+  /// overridden with the [meteringPoint] provided for the specified
   /// [meteringMode] type only, with all other metering points of other modes
   /// left untouched. If no current action exists, only the specified
   /// [meteringPoint] will be set. Thus, the focus and metering action started

@@ -1,3 +1,7 @@
+## 2.15.2
+
+* Fixed typos in documentation comments.
+
 ## 2.15.1
 
 * Fixes `VideoRecordedEvent` equality and `hashCode` to compare the recorded file's path,

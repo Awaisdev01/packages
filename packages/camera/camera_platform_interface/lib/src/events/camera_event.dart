@@ -193,12 +193,12 @@ class CameraClosingEvent extends CameraEvent {
   int get hashCode => super.hashCode;
 }
 
-/// An event fired when an error occured while operating the camera.
+/// An event fired when an error occurred while operating the camera.
 class CameraErrorEvent extends CameraEvent {
   /// Build a CameraError event triggered from the camera represented by
   /// `cameraId`.
   ///
-  /// The `description` represents the error occured on the camera.
+  /// The `description` represents the error occurred on the camera.
   const CameraErrorEvent(super.cameraId, this.description);
 
   /// Converts the supplied [Map] to an instance of the [CameraErrorEvent]

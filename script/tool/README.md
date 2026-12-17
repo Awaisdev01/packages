@@ -62,7 +62,7 @@ Most commands take a `--packages` argument to control which package(s) the
 command is targetting. An package name can be any of:
 - The name of a package (e.g., `path_provider_android`).
 - The name of a federated plugin (e.g., `path_provider`), in which case all
-  packages that make up that plugin will be targetted.
+  packages that make up that plugin will be targeted.
 - A combination federated_plugin_name/package_name (e.g.,
   `path_provider/path_provider` for the app-facing package).
 
